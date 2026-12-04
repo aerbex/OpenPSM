@@ -10,7 +10,7 @@ from pathlib import Path
 
 import requests
 
-BASE_URL = "https://psmregister-neu.baes.gv.at/apipsm/api/v1/psm"
+BASE_URL = "https://psmregister.baes.gv.at/apipsm/api/v1/psm"
 OUTPUT_PATH = Path(__file__).parent.parent / "data" / "psm-register.json"
 SEARCH_CHARS = string.ascii_lowercase + string.digits + "äöü"
 REQUEST_DELAY = 10  # seconds before each product query, including the first
