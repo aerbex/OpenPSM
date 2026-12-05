@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-04T00:06:14",
+  "lastUpdate": "2026-12-05T00:12:09",
   "products": [
     {
       "tradeName": "1,4Sight",
@@ -822,6 +822,10 @@
       "registrationNumber": "4411-0"
     },
     {
+      "tradeName": "Broadway Plus",
+      "registrationNumber": "4411-1"
+    },
+    {
       "tradeName": "Brodal SC 500",
       "registrationNumber": "4524-0"
     },
@@ -872,6 +876,10 @@
     {
       "tradeName": "Cadou SC",
       "registrationNumber": "3941-0"
+    },
+    {
+      "tradeName": "Caldera 700 WG",
+      "registrationNumber": "4625-1"
     },
     {
       "tradeName": "Californicus-System",
@@ -1184,6 +1192,10 @@
     {
       "tradeName": "Clap",
       "registrationNumber": "3830-0"
+    },
+    {
+      "tradeName": "Clap",
+      "registrationNumber": "3830-1"
     },
     {
       "tradeName": "Clap Forte",
@@ -2034,6 +2046,10 @@
       "registrationNumber": "4405-0"
     },
     {
+      "tradeName": "Difaz",
+      "registrationNumber": "4405-1"
+    },
+    {
       "tradeName": "Difcor",
       "registrationNumber": "3323-2"
     },
@@ -2152,6 +2168,10 @@
     {
       "tradeName": "Dukes",
       "registrationNumber": "4537-0"
+    },
+    {
+      "tradeName": "Dukes",
+      "registrationNumber": "4537-1"
     },
     {
       "tradeName": "Duplosan KV",
@@ -2354,6 +2374,10 @@
       "registrationNumber": "4387-1"
     },
     {
+      "tradeName": "Evogard",
+      "registrationNumber": "2885-901"
+    },
+    {
       "tradeName": "Evure",
       "registrationNumber": "3214-901"
     },
@@ -2394,6 +2418,10 @@
       "registrationNumber": "4034-0"
     },
     {
+      "tradeName": "Fabulis OD",
+      "registrationNumber": "4034-1"
+    },
+    {
       "tradeName": "Falkon",
       "registrationNumber": "3187-0"
     },
@@ -2424,6 +2452,10 @@
     {
       "tradeName": "Fantic F",
       "registrationNumber": "3290-0"
+    },
+    {
+      "tradeName": "Fantic F NC WG",
+      "registrationNumber": "3290-2"
     },
     {
       "tradeName": "Fatizol 100 EC",
@@ -2890,6 +2922,10 @@
       "registrationNumber": "3279-0"
     },
     {
+      "tradeName": "Gibb Plus 11 SL",
+      "registrationNumber": "3279-1"
+    },
+    {
       "tradeName": "Giber Gobbi 10",
       "registrationNumber": "4202-0"
     },
@@ -2908,6 +2944,10 @@
     {
       "tradeName": "Globaryll 100",
       "registrationNumber": "3434-0"
+    },
+    {
+      "tradeName": "Globaryll 100 SL",
+      "registrationNumber": "3434-1"
     },
     {
       "tradeName": "Glosset SC",
@@ -2968,6 +3008,10 @@
     {
       "tradeName": "Grassrooter",
       "registrationNumber": "3963-0"
+    },
+    {
+      "tradeName": "Grassrooter",
+      "registrationNumber": "3963-1"
     },
     {
       "tradeName": "Grecale",
@@ -5058,6 +5102,10 @@
       "registrationNumber": "3274-0"
     },
     {
+      "tradeName": "Prize",
+      "registrationNumber": "4154-1"
+    },
+    {
       "tradeName": "Problad",
       "registrationNumber": "4522-0"
     },
@@ -5100,6 +5148,10 @@
     {
       "tradeName": "Promalin",
       "registrationNumber": "4220-1"
+    },
+    {
+      "tradeName": "Promalin NT",
+      "registrationNumber": "4220-2"
     },
     {
       "tradeName": "Proman",
@@ -5734,6 +5786,10 @@
       "registrationNumber": "3938-0"
     },
     {
+      "tradeName": "Scab 80 WDG",
+      "registrationNumber": "3638-2"
+    },
+    {
       "tradeName": "Scala",
       "registrationNumber": "3064-0"
     },
@@ -6218,6 +6274,10 @@
       "registrationNumber": "4451-0"
     },
     {
+      "tradeName": "Sporax",
+      "registrationNumber": "4451-1"
+    },
+    {
       "tradeName": "Spotlight",
       "registrationNumber": "2878-902"
     },
@@ -6488,6 +6548,10 @@
     {
       "tradeName": "Suprax",
       "registrationNumber": "4335-0"
+    },
+    {
+      "tradeName": "Suprax",
+      "registrationNumber": "4335-1"
     },
     {
       "tradeName": "Surrender",
@@ -7392,6 +7456,10 @@
     {
       "tradeName": "Zintal Forte",
       "registrationNumber": "4619-0"
+    },
+    {
+      "tradeName": "Zongruum",
+      "registrationNumber": "3905-3"
     },
     {
       "tradeName": "Zorn Gold Schneckenkorn",
