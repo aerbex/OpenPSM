@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-15T00:07:17",
+  "lastUpdate": "2026-12-16T00:08:41",
   "products": [
     {
       "tradeName": "1,4Sight",
@@ -182,6 +182,10 @@
       "registrationNumber": "4301-0"
     },
     {
+      "tradeName": "Ambrilia",
+      "registrationNumber": "4707-0"
+    },
+    {
       "tradeName": "Amidir",
       "registrationNumber": "4021-0"
     },
@@ -288,10 +292,6 @@
     {
       "tradeName": "Aphiscout",
       "registrationNumber": "4683-0"
-    },
-    {
-      "tradeName": "Applaud 25 SC",
-      "registrationNumber": "4040-0"
     },
     {
       "tradeName": "AppleSmart 3,3 VP",
