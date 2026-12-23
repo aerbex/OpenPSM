@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-22T00:06:11",
+  "lastUpdate": "2026-12-23T00:07:35",
   "products": [
     {
       "tradeName": "1,4Sight",
@@ -2174,6 +2174,10 @@
       "registrationNumber": "2037-901"
     },
     {
+      "tradeName": "Dyllis",
+      "registrationNumber": "4714-0"
+    },
+    {
       "tradeName": "Dynali",
       "registrationNumber": "3256-0"
     },
@@ -2460,6 +2464,10 @@
     {
       "tradeName": "Ferrex",
       "registrationNumber": "4051-0"
+    },
+    {
+      "tradeName": "Fidantra",
+      "registrationNumber": "4718-0"
     },
     {
       "tradeName": "Finalsan AF Unkrautfrei",
@@ -3230,12 +3238,12 @@
       "registrationNumber": "2827-1"
     },
     {
-      "tradeName": "Isomate CLR",
-      "registrationNumber": "3001-0"
+      "tradeName": "Isomate C TT",
+      "registrationNumber": "2849-0"
     },
     {
-      "tradeName": "Isomate CTT",
-      "registrationNumber": "2849-0"
+      "tradeName": "Isomate CLR",
+      "registrationNumber": "3001-0"
     },
     {
       "tradeName": "Isomate CTT",
@@ -5352,6 +5360,10 @@
     {
       "tradeName": "Ranman Top",
       "registrationNumber": "3436-3"
+    },
+    {
+      "tradeName": "Ranman Top",
+      "registrationNumber": "3436-4"
     },
     {
       "tradeName": "Rapsan",
